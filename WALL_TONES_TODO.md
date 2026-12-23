@@ -11,6 +11,10 @@ Game backlog for what still needs work. Current open items come first; completed
 - Queue status:18Nov 11:55 queue result: 120/122/126/140/141/142/144/148/149/156 verified CLOSED without merges or branch deletion; history and branches preserved. The open PR list is only 153 (Skip Voice, unmerged) and 163 (draft encouragement voice assets). 131 was already closed unmerged at 10:58; its code was absorbed through 129 (b5623f4f), an ancestor of tested main and the production app tree, so its old standalone preview is retired. Code integration does not establish real-room Quest collision acceptance. PR125 merged to main 18Nov 11:54 with full end-to-end validation pending, not verified done; 153 remains unmerged. 163 is a draft assets-only PR at c3e552a4.
 - Merge/feature completion is scoped. Hardware gaps, later polish and unresolved design choices remain open; green automation alone is not physical acceptance. Documentation changes authorize no gameplay merges or deployments.
 
+## In progress
+
+- [~] Restore the radio bed under both casts of the Cypher backstory. Audio-only change; clip order, dialogue and game triggers are unchanged. Pending review and device listening.
+
 ## Not started
 
 - [ ] 147. Cover page sound/subtitles prompt (Oded, 2026-11-20 20:42): on the cover page, add a "Best with sound on" note with a headphones hint, or offer to turn on subtitles. Possibly also check the device volume and, if it is low or muted, show a popup offering to turn subtitles on. Feasibility caveat: browsers may not expose the device volume, so the volume check may not be implementable; in that case the sound-on note and/or subtitles offer stands alone. Backlog only; no implementation approved.
